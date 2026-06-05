@@ -11,11 +11,21 @@
 
 /* Global Styles */
 body {  
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Roboto', sans-serif !important;
     background-color: var(--acero-claro);
     color: var(--texto-oscuro);
     margin: 0;
     padding: 0;
+}
+
+h2 {
+    color: var(--azul-oscuro);
+    font-weight: 700;
+}
+
+i {
+    color: var(--azul-principal);
+    font-size: 1.5rem;
 }
 
 .color-button {
