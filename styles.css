@@ -67,6 +67,61 @@ i {
     }
 }
 
+.nosotros {
+    background-color: var(--azul-oscuro);
+    color: var(--texto-blanco);
+    padding: 60px 20px;
+
+     h2 {
+        font-size: 1.5rem;
+        font-weight: 700;
+    }
+
+    p {
+        font-size: 1rem;
+        margin-top: 10px;
+        font-weight: 400;
+        color: var(--texto-blanco) !important;
+    }
+}
+
+.nosotros-card {
+    background-color: #001A41;
+    color: var(--texto-blanco);
+    border-radius: 10px;
+    border: 1px solid var(--azul-principal);
+    padding: 20px;
+    margin: 20px 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+.nosotros-experience {
+    background-color: var(--azul-principal);
+    color: var(--texto-blanco);
+    border-radius: 10px;
+    border: 1px solid var(--azul-oscuro);
+    padding: 20px;
+    font-size: 1.2rem;
+    margin-top: 10px;
+    text-align: center;
+
+    i {
+        color: var(--texto-blanco);
+    }
+}
+
+.nosotros-time {
+    background-color: #001A41;
+    color: var(--texto-blanco);
+    border-radius: 10px;
+    border: 1px solid var(--azul-principal);
+    padding: 20px;
+    margin: 20px 0;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
 
 /* Media Queries for responsive design: */
 
