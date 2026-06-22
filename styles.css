@@ -123,6 +123,18 @@ i {
 
 }
 
+.proximamente-button {
+    background-color: #85CBED;
+    color: var(--azul-principal);
+    border: none;
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-size: 0.8rem;
+
+}
+
 /* Media Queries for responsive design: */
 
 @media (min-width: 768px) {
