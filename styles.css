@@ -44,12 +44,27 @@ i {
 .logo-header {
     width: 180px;
     height: 80px;
+    transition: width 0.3s ease, height 0.3s ease;
+}
+
+.navbar-shrink {
+    background-color: var(--texto-blanco) !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+}
+
+.navbar-shrink .logo-header {
+    width: 120px;
+    height: 50px;
 }
 
 
 .hero-section {
+    background-color: var(--azul-oscuro);
     background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(./assets/img/hero.png);
     background-size: cover;
+    background-position: center;
     color: var(--texto-blanco);
     padding: 60px 20px;
     text-align: center;
@@ -133,6 +148,150 @@ i {
     transition: background-color 0.3s ease, color 0.3s ease;
     font-size: 0.8rem;
 
+}
+
+/* Service Cards */
+.service-card {
+    background-color: var(--texto-blanco);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.service-image {
+    display: block;
+    border-radius: 0;
+}
+
+.service-icon {
+    font-size: 1.4rem;
+    color: var(--azul-principal);
+}
+
+/* Testimonios */
+.testimonios {
+    background-color: var(--acero-claro);
+}
+
+.testimonio-card {
+    background-color: var(--texto-blanco);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonio-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.testimonio-stars {
+    color: #f5a623;
+    font-size: 1rem;
+}
+
+.testimonio-text {
+    font-style: italic;
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.testimonio-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.testimonio-avatar {
+    font-size: 2.5rem;
+    color: var(--azul-principal);
+}
+
+.testimonio-author strong {
+    display: block;
+    color: var(--azul-oscuro);
+}
+
+.testimonio-author span {
+    font-size: 0.85rem;
+    color: var(--acero);
+}
+
+/* Aliados */
+.aliados {
+    background-color: var(--texto-blanco);
+}
+
+.aliados img {
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+    filter: grayscale(20%);
+}
+
+.aliados img:hover {
+    opacity: 1;
+    filter: grayscale(0%);
+}
+
+/* Contact Form Section */
+.contact-form-section {
+    background-color: var(--acero-claro);
+}
+
+/* Domotizacion */
+.domotizacion {
+    background: linear-gradient(135deg, var(--azul-oscuro) 0%, #002a5c 100%);
+    color: var(--texto-blanco);
+}
+
+.domotizacion h2 {
+    color: var(--texto-blanco);
+    font-weight: 700;
+}
+
+.domotizacion p {
+    color: var(--acero-claro);
+}
+
+.domotizacion .color-button {
+    margin-top: 20px;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--azul-oscuro) !important;
+    color: var(--texto-blanco);
+}
+
+.footer a {
+    color: var(--acero-claro);
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: var(--texto-blanco);
+}
+
+.footer p {
+    color: var(--acero);
+}
+
+/* Form validation */
+.form-control:focus {
+    border-color: var(--azul-principal);
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.form-control.is-invalid {
+    border-color: #dc3545;
 }
 
 /* Media Queries for responsive design: */
